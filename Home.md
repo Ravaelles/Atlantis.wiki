@@ -2,7 +2,11 @@
 
 You can use both Eclipse or NetBeans to write your bot. It's up to you. Most people use Eclipse.
 
-To use **Eclipse **follow the steps as described [here](http://sscaitournament.com/index.php?action=tutorial). 
+***
+
+To use **Eclipse** follow the steps as described [here](http://sscaitournament.com/index.php?action=tutorial). 
+
+***
 
 If you however prefer to use **NetBeans** (like I do) all you need to do is to:
 - File -> New Project
