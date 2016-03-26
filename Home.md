@@ -9,7 +9,7 @@ To use **Eclipse** follow the steps as described [here](http://sscaitournament.c
 ***
 
 If you however prefer to use **NetBeans** (like I do) all you need to do is to:
-- File -> New Project
+- `File` > `New Project`
 - `Java Project from existing sources`
 - Indicate Atlantis directory, give project any name you like
 - In the next tab add `src` directory as the source
