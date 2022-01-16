@@ -1,19 +1,17 @@
-# IDE: Eclipse or NetBeans?
+# BWAPI configuration
 
-You can use both Eclipse or NetBeans to write your bot. It's up to you. Most people use Eclipse.
+Locate your `bwapi.ini` file (usually in `Starcraft/bwapi-data/bwap.ini`) and set `auto_menu` to `SINGLE_PLAYER` like so:
+```
+auto_menu = SINGLE_PLAYER
+```
 
-***
+# Chaoslauncher configuration
 
-To use **Eclipse** follow the steps as described [here](http://sscaitournament.com/index.php?action=tutorial). 
+In order to achieve smoothest development with Atlantis, I recommend setting Chaoslauncher to use these settings:
 
-***
+**Image A)** https://prnt.sc/26eam9o
 
-If you however prefer to use **NetBeans** (like I do) all you need to do is to:
-- `File` > `New Project`
-- `Java Project from existing sources`
-- Indicate Atlantis directory, give project any name you like
-- In the next tab add `src` directory as the source
-- Click finish
-- Right click on project and select `Properties`
-- Choose `Libraries` section and select 32-bit Java Platform
-- You should now be able to run your project in NetBeans :+1: 
+**Image B)** https://prnt.sc/26eamdx
+
+This will make both Chaoslauncher and Starcraft run automatically from IDE. When you run Atlantis locally, it starts Chaoslauncher process, which in turn starts Starcraft if you configure it like in image B.
+
